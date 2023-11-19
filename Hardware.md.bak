@@ -37,5 +37,5 @@ The OLED version was contributed by netizen @xiaohail. You can click [here](http
 
 # Alternative versions
 
-There are alternative versions of the board, you can checkout on the [boards-thirdparty](boards-thirdparty) section
+There are alternative versions of the board, you can checkout on the [Boards-Thirdparty](Boards-Thirdparty) section
 
