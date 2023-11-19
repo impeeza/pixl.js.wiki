@@ -14,6 +14,7 @@ You can use [Kicad 6](https://www.kicad.org/download/) to open and edit the PCB 
 
 # Pictures
 Some pictures of current devices are:
+
 ![pixl.js 1](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-3.jpg)
 ![pixl.js 2](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-4.jpg)
 ![pixl.js 3](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-5.jpg)
