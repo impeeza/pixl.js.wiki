@@ -35,7 +35,7 @@ The OLED version was contributed by netizen @xiaohail. You can click [here](http
 ![OLED](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-oled1.png)
 
 
-# Alternative versions
+# Alternative versions [Boards Alternative][Alternatives]
 
 There are alternative versions of the board, you can checkout on the [Boards-Thirdparty](Boards-Thirdparty) section
 
