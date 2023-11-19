@@ -73,11 +73,9 @@ From the **Main Menu** you can put the device in DFU mode pressing:
 
 Now you device is on DFU mode, use any of the [nRF Connect APP](#nRF-Connect-APP)  or [Directly to the Firmware Update Page](Directly-to-the-Firmware-Update-Page) methods to upgrade the fimware.
 
+------------
+
 From the "**Main Menu**" you also can **Enter the BLE File Transfer** Mode by pressing:
 - LEFT x 2
 - MIDDLE
 As you are BLE File Transfer mode you can use the [File Transfer Web Page.](#file-transfer-web-page) method to upgrade the firmware.
-
-
-
-
