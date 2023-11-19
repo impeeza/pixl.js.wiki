@@ -7,13 +7,13 @@ This fork is divided in two main sections, Hardware and Firmware
 
 ## **[Hardware](Hardware)**
 [![Example](https://github.com/solosky/pixl.js/raw/main/assets/pixljs-3.jpg "Example")](https://github.com/solosky/pixl.js/raw/main/assets/pixljs-3.jpg "Example")
-### [PCB](Hardware#PCB)
-### [BOM](Hardware#BOM)
-### [Pictures](Hardware#Pictures)
-### [Demo](Hardware#Demo)
-### [Shell](Hardware#Shell)
-### [OLED version](Hardware#OLED-version) 
-### [Alternative Boards](Hardware#Boards-Thirdparty)
+	### [PCB](Hardware#PCB)
+	### [BOM](Hardware#BOM)
+	### [Pictures](Hardware#Pictures)
+	### [Demo](Hardware#Demo)
+	### [Shell](Hardware#Shell)
+	### [OLED version](Hardware#OLED-version) 
+	### [Alternative Boards](Hardware#Boards-Thirdparty)
 
 
 
