@@ -25,12 +25,12 @@ In order to use some features of the firmware you must to provide «key_retail.b
 - ### A guide to [Flash the Firmware](Flash-Firmware "Flash the Firmware")
 - ### [Building the firmware](Build-Firmware)
 - ### Using the firmware
-- #### Amiibo Emulator App
-- #### Amiibo Database App
-- #### AmiiboLink Emulator APP
-- #### BLE File Transfer APP
-- #### Settings APP
-- #### tip using keyretail
+    - #### Amiibo Emulator App
+    - #### Amiibo Database App
+    - #### AmiiboLink Emulator APP
+    - #### BLE File Transfer APP
+    - #### Settings APP
+    - #### tip using keyretail
 
 ## Techinical Documentation
 - ### bluetooth protocol
