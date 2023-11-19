@@ -5,37 +5,36 @@ The pixl.js hardware is developed and maintained on the repository, you can acce
 hw/RevC is the latest PCB version, its recommended to use it.
 You can use [Kicad 6](https://www.kicad.org/download/) to open and edit the PCB and Schematic files.
 
-![image](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-pcb-revc.png)
+![pixl.js PCB](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-pcb-revc.png)
 
 # BOM
-The Bill of Materials in interactive format are aslo available, you can download them from:
-* [RevC InteractiveHtmlBom](docs/RevC-ibom.html)
-* [RevC InteractiveHtmlBom](RevC-ibom.html)
-* [RevC Bill of Materials Buying Guide](RevC-bom)
+* The BoM is summaried on the doc: [RevC Bill of Materials Buying Guide](RevC-bom)
+* The Bill of Materials in interactive format are also available, you can download it from: [RevC InteractiveHtmlBom](docs/RevC-ibom.html)
 
 
 # Pictures
-![image](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-3.jpg)
-![image](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-4.jpg)
-![image](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-5.jpg)
+Some pictures of current devices are:
+![pixl.js 1](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-3.jpg)
+![pixl.js 2](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-4.jpg)
+![pixl.js 3](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-5.jpg)
 
 # Demo
 
-[The new version of the Amiibo simulator now allows unlimited amiibo readings on game!, trought random UUID](https://www.bilibili.com/video/BV1TD4y1t76A/)
+[The latest version of the Amiibo Emulator APP can generate random UUIDs allowing unlimited amiibo readings on game!, This video is a example](https://www.bilibili.com/video/BV1TD4y1t76A/)
 
 # Shell
 
 A shell for this project, made by Mr. Baicheng can be downloaded [here](https://www.thingiverse.com/thing:5877482)
-![image](https://github.com/solosky/pixl.js/blob/main/assets/pixjs-case1.png)
-
-# Alternative versions
-
-[docs/boards-thirdparty.md](docs/boards-thirdparty.md)
+![SHELL](https://github.com/solosky/pixl.js/blob/main/assets/pixjs-case1.png)
 
 # OLED version
 
 The OLED version was contributed by netizen @xiaohail. You can click [here](https://gitlab.com/xiaohai/pixl.js) to download the PCB.
 
-![image](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-oled1.png)
+![OLED](https://github.com/solosky/pixl.js/blob/main/assets/pixljs-oled1.png)
 
+
+# Alternative versions
+
+There are alternative versions of the board, you can checkout on the [boards-thirdparty](boards-thirdparty) section
 
