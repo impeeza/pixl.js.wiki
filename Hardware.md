@@ -21,7 +21,7 @@ Some pictures of current devices are:
 
 # Demo
 
-[The latest version of the Amiibo Emulator APP can generate random UUIDs allowing unlimited amiibo readings on game!, This video is a example](https://www.bilibili.com/video/BV1TD4y1t76A/)
+[The latest version of the Amiibo Emulator APP can generate random UUIDs allowing unlimited amiibo readings on game! This video is a example](https://www.bilibili.com/video/BV1TD4y1t76A/)
 
 # Shell
 

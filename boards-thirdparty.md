@@ -1,4 +1,4 @@
-# Other Alternatives
+# pixl lite - 89g
 
 Here is a list of third-party alternative versions provided by netizens, and only supported boards are listed.
 
