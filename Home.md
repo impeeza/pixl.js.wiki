@@ -9,6 +9,22 @@ This fork is divided in two main sections, Hardware and Firmware
 [![Example](https://github.com/solosky/pixl.js/raw/main/assets/pixljs-3.jpg "Example")](https://github.com/solosky/pixl.js/raw/main/assets/pixljs-3.jpg "Example")
 
 ## **Firmware**
+A guide to [Flash the Firmware](Flash-Firmware "Flash the Firmware")
+
+[Building the firmware](Build-Firmware)
+
+File upload
 
 
+Using the firmware
+	tip using keyretail
+
+Addendums
+
+bluetooth protocol
+
+
+Credits
+Contributions
+disclaimer
 
