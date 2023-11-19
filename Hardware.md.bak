@@ -10,6 +10,7 @@ You can use [Kicad 6](https://www.kicad.org/download/) to open and edit the PCB 
 # BOM
 The Bill of Materials in interactive format are aslo available, you can download them from:
 * [RevC InteractiveHtmlBom](docs/RevC-ibom.html)
+* [RevC InteractiveHtmlBom](RevC-ibom)
 * [RevC Bill of Materials Buying Guide](RevC-bom)
 
 
