@@ -55,11 +55,11 @@ Then press the `SELECT DEVICE` button on the page you should see a device called
 # Repair wrong firmware version.
 If by mistake you program the wrong version (LCD/OLED) on your device, the device will work but will no show information on screen, the backlight of the LCD version could turn on.
 
-You can use the [Wired Method](#Method 1: Wired "Wired Method") to flash the correct firmware version.
+You can use the [Wired Method](Flash-Firmware#Method 1: Wired "Wired Method") to flash the correct firmware version.
 
 Also you can blindly navigate trought menu and put your device on BLE or DUF mode then use the correspondant metho to upgrade the firmware.
 
-**To Enter on the DFU mode** and then use the [nRF Connect APP method](#nRF Connect APP)  or the [Directly to the Firmware Update Page method](#Directly to the Firmware Update Page).
+**To Enter on the DFU mode** and then use the [nRF Connect APP method](Flash-Firmware#nRF Connect APP)  or the [Directly to the Firmware Update Page method](Flash-Firmware#Directly to the Firmware Update Page).
 
 *You can remove and put back the batter to be sure you are on the "Main Menu".*
 
@@ -71,12 +71,12 @@ From the Main Menu you can put the device in DFU mode pressing:
 - LEFT X 3
 - MIDDLE
 
-Now you device is on DFU mode, use any of the [nRF Connect APP](#method-2-ota-update)  or [Directly to the Firmware Update Page](#Directly to the Firmware Update Page) methods to upgrade the fimware.
+Now you device is on DFU mode, use any of the [nRF Connect APP](Flash-Firmware#nRF Connect APP)  or [Directly to the Firmware Update Page](Flash-Firmware#Directly to the Firmware Update Page) methods to upgrade the fimware.
 
 From the "Main Menu" you also can **Enter the BLE File Transfer** Mode by pressing:
 - LEFT x 2
 - MIDDLE
-As you are BLE File Transfer mode you can use the [File Transfer Web Page.](Flash-Firmware#method-2-ota-update) method to upgrade the firmware.
+As you are BLE File Transfer mode you can use the [File Transfer Web Page.](Flash-Firmware#File Transfer Web Page.) method to upgrade the firmware.
 
 
 
