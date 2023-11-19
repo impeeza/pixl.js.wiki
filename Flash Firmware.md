@@ -19,7 +19,7 @@ You can also use OpenOCD to flash the device, this is an example of the command 
 ```
 openocd -f interface/cmsis-dap.cfg -c "transport select swd" -f target/nrf52.cfg -d2 -c init -c "reset init" -c halt -c "nrf5 mass_erase" -c "program pixjs_all. hex verify" -c "program nrf52832_xxaa.hex verify" -c exit
 ```
-After first flashi is completed, subsequent firmware updates can be done via OTA.
+After first flash is completed, subsequent firmware updates can be done via OTA.
 
 ## Method 2: OTA update
 This method is only applicable to Pixl.js devices that have been successfully programed via wired method.
@@ -32,7 +32,9 @@ On the Devices List, select pixl.js (or pixl dfu) and tap the button `CONNECT`
 Put your pixl.js device on "Firmware Update" mode, then the device will enter DFU mode.  To do so, select the `Settings` app and select the item `Firmware Update`.
 
 Open "nRF Connect" app on your phone and connect to the device named `pixl dfu` to update the firmware.
+
 On iOS, The firmware is `pixjs_ota_vxxx.zip` in the compressed package and needs to be shared with the nrfconnect application through WeChat or QQ.
+
 On Android you can use the DFU icon on the upper right of the screen, Select the `Distribution packet (ZIP)` option and browse your storage for the `pixjs_ota_vxxx.zip` file.
 
 ### Web page method
@@ -45,9 +47,11 @@ First you can connect the device to [official web page](https://pixl.amiibo.xyz/
 
 #### Directly to the Firmware Update Page.
 Also you can go directly to the Firmware Update Page.
+
 First you need to put your pixl.js device on "Firmware Update" mode.  To do so, select the `Settings` app and select the item `Firmware Update`.
 
 Open the [firmware update page](https://thegecko.github.io/web-bluetooth-dfu).  Drag and drop or select `pixljs_ota_xxx.zip` file from the folder where you extract the firmware package.
+
 Then press the `SELECT DEVICE` button on the page you should see a device called `pixl dfu` connect to start the firmware upgrade process.
 
 
@@ -77,4 +81,5 @@ Now you device is on DFU mode, use any of the [nRF Connect APP](#nRF-Connect-APP
 From the "**Main Menu**" you also can **Enter the BLE File Transfer** Mode by pressing:
 - LEFT x 2
 - MIDDLE
+
 As you are BLE File Transfer mode you can use the [File Transfer Web Page.](#file-transfer-web-page) method to upgrade the firmware.
