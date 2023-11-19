@@ -11,7 +11,8 @@ Download the latest version of the firmware zip package. It should contain next 
 - pixljs.hex
 - pixljs_all.hex
 - fw_readme.txt
-- pixjs_ota_v237.zip 
+- pixjs_ota_v237.zip
+
 You need to connect the 3.3 Volt, GND, SWDIO and SWDCLK leads.  you can use the file  `fw_update.bat` to flash the `pixjs_all.hex` firmware.
 
 You can also use OpenOCD to flash the device, this is an example of the command to execute:
