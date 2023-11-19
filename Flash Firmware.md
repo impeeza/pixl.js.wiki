@@ -1,5 +1,3 @@
-Flashing the Firmware
-
 After you build the hardware you need to flash the firmware for the first time, that can only be achieved via wired method
 
 The firmware can be flashed or upgraded using one of the follow methods:
