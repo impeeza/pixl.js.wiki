@@ -61,11 +61,11 @@ Also you can blindly navigate trought menu and put your device on BLE or DUF mod
 
 **To Enter on the DFU mode** and then use the [nRF Connect APP method](Flash-Firmware#nRF Connect APP)  or the [Directly to the Firmware Update Page method](Flash-Firmware#Directly to the Firmware Update Page).
 
-*You can remove and put back the batter to be sure you are on the "Main Menu".*
+*You can remove and put back the batter to be sure you are on the "**Main Menu**".*
 
 *If needed press any button to wake up the device*
 
-From the Main Menu you can put the device in DFU mode pressing:
+From the **Main Menu** you can put the device in DFU mode pressing:
 - LEFT
 - MIDDLE
 - LEFT X 3
@@ -73,7 +73,7 @@ From the Main Menu you can put the device in DFU mode pressing:
 
 Now you device is on DFU mode, use any of the [nRF Connect APP](#nRF-Connect-APP)  or [Directly to the Firmware Update Page](Directly-to-the-Firmware-Update-Page) methods to upgrade the fimware.
 
-From the "Main Menu" you also can **Enter the BLE File Transfer** Mode by pressing:
+From the "**Main Menu**" you also can **Enter the BLE File Transfer** Mode by pressing:
 - LEFT x 2
 - MIDDLE
 As you are BLE File Transfer mode you can use the [File Transfer Web Page.](#file-transfer-web-page) method to upgrade the firmware.
