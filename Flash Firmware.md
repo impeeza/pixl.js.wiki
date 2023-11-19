@@ -71,7 +71,7 @@ From the **Main Menu** you can put the device in DFU mode pressing:
 - LEFT X 3
 - MIDDLE
 
-Now you device is on DFU mode, use any of the [nRF Connect APP](#nRF-Connect-APP)  or [Directly to the Firmware Update Page](Directly-to-the-Firmware-Update-Page) methods to upgrade the fimware.
+Now you device is on DFU mode, use any of the [nRF Connect APP](#nRF-Connect-APP)  or [Directly to the Firmware Update Page](#directly-to-the-firmware-update-page) methods to upgrade the fimware.
 
 ------------
 
