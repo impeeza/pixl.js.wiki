@@ -15,7 +15,7 @@
 | 13 | C13 | C_0402_1005Metric | 1 | 1uF/16V |  |
 | 14 | C20,C15 | C_0402_1005Metric | 2 | 180pF |  |
 | 15 | R8,R7 | R_0402_1005Metric | 2 | 4.7K |  |
-| 16 | U3 | USON-8_3x2mm_0.5pich | 1 | GD25Q16C/ZD25WQ16BUIGR| [Purchase Option #1 Low voltage version recommended](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.2c202e8dYacXja&id=649864805980&_u=r3umvhn2e64) \| [Purchase Option #2 Non-low voltage version](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.2c202e8dYacXja&id=673834706188&_u=r3umvhn2527) |
+| 16 | U3 | USON-8_3x2mm_0.5pich | 1 | GD25Q16C/ZD25WQ16BUIGR| [Purchase Option #1 Low voltage version, recommended](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.2c202e8dYacXja&id=649864805980&_u=r3umvhn2e64) \| [Purchase Option #2 Non-low voltage version](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.2c202e8dYacXja&id=673834706188&_u=r3umvhn2527) |
 | 17 | C9 | C_0402_1005Metric | 1 | 10uF |  |
 | 18 | AE1 | AN2051 | 1 | Antenna | [Purchase Option #1](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.2c202e8dYacXja&id=558699169012&_u=r3umvhndb66) |
 | 19 | C18 | C_0402_1005Metric | 1 | 0.8pF |  |
