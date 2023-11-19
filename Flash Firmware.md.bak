@@ -76,7 +76,7 @@ Now you device is on DFU mode, use any of the [nRF Connect APP](https://github.c
 From the "Main Menu" you also can **Enter the BLE File Transfer** Mode by pressing:
 - LEFT x 2
 - MIDDLE
-As you are BLE File Transfer mode you can use the [File Transfer Web Page.](https://github.com/impeeza/pixl.js/wiki/Flash-Firmware#method-2-ota-update) method to upgrade the firmware.
+As you are BLE File Transfer mode you can use the [File Transfer Web Page.](/Flash-Firmware#method-2-ota-update) method to upgrade the firmware.
 
 
 
