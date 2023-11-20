@@ -33,9 +33,9 @@ In order to use some features of the firmware you must to provide «key_retail.b
     - #### [Settings APP](Using-Firmware/#Settings-1)
 
 ## Techinical Documentation
-- ### [bluetooth BLE File Transfer protocol](ble_protocol)
-- ### [amiibolink BLE Protocol](amiibolink_ble)
-- ### [amiidb](amiidb)
+- ### [Bluetooth BLE File Transfer protocol](ble_protocol)
+- ### [AmiiboLink BLE Protocol](amiibolink_ble)
+- ### [Amiibo Database Doc.](amiidb)
 - ### [video player](video_player) (Retired on Firmware 2.5.2 due to flash size restrictions.
 
 ## Credits

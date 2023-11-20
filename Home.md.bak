@@ -34,9 +34,9 @@ In order to use some features of the firmware you must to provide «key_retail.b
 
 ## Techinical Documentation
 - ### [bluetooth BLE File Transfer protocol](ble_protocol)
-- ### [amiibolink_ble](amiibolink_ble)
+- ### [amiibolink BLE Protocol](amiibolink_ble)
 - ### [amiidb](amiidb)
-- ### [video_player](video_player)
+- ### [video player](video_player) (Retired on Firmware 2.5.2 due to flash size restrictions.
 
 ## Credits
 
