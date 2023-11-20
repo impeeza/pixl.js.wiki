@@ -14,7 +14,7 @@ This fork is divided in two main sections, Hardware and Firmware
 - ### [Demo](01-Hardware#Demo)
 - ### [Shell](01-Hardware#Shell)
 - ### [OLED version](01-Hardware#OLED-version) 
-- ### [Alternative Boards](01-Hardware#Boards-Thirdparty)
+- ### [Alternative Boards](01-Hardware#alternative-boards)
 
 ## **Firmware**
 In order to use some features of the firmware you must to provide «key_retail.bin» file, should be uploaded to the root directory of the device storage before it can be used.  You need to provide a legally adquired one, you can use a tool to extract it from your console (3DS or Switch).

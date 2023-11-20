@@ -1,5 +1,4 @@
-Hardware
-#PCB
+# PCB
 The pixl.js hardware is developed and maintained on the repository, you can access the latest version of the hardware on [Hardware section of the GitHub repo.](https://github.com/solosky/pixl.js/tree/main/hw "Hardware section of the GitHub repo.")
 
 hw/RevC is the latest PCB version, its recommended to use it.
