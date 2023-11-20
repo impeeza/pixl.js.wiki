@@ -23,6 +23,7 @@ In order to use some features of the firmware you must to provide the «key_reta
 >SHA1:	bbdbb49a917d14f7a997d327ba40d40c39e606ce
 
 - ### A guide to [Flash the Firmware](02-Flash-Firmware "Flash the Firmware")
+- ### To help on the internationalization of the Firmware you can follow the [Guide](https://github.com/solosky/pixl.js/blob/develop/fw/docs/translation.md).
 - ### [Building the firmware](03-Build-Firmware)
 - ### [Using the firmware](04-Using-Firmware)
     - #### [Concepts](04-Using-Firmware/#Firmware-Concepts)
