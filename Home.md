@@ -17,7 +17,7 @@ This fork is divided in two main sections, Hardware and Firmware
 - ### [Alternative Boards](01-Hardware#alternative-boards)
 
 ## **Firmware**
-In order to use some features of the firmware you must to provide «key_retail.bin» file, should be uploaded to the root directory of the device storage before it can be used.  You need to provide a legally adquired one, you can use a tool to extract it from your console (3DS or Switch).
+In order to use some features of the firmware you must to provide the «key_retail.bin» file, should be uploaded to the root directory of the device storage before it can be used.  You need to provide a legally adquired one, you can use a tool to extract it from your console (3DS or Switch).
 >**key_retail.bin checksums:**
 >MD5:	45fd53569f5765eef9c337bd5172f937
 >SHA1:	bbdbb49a917d14f7a997d327ba40d40c39e606ce
