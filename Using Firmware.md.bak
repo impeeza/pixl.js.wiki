@@ -209,7 +209,7 @@ Allows to select how many slots are available to «My Amiibo» section, values f
 Exit the Amiibo Database and returns to Main Menu.
 
 ----
-#AmiiboLink
+# AmiiboLink
 This application emulates an AmiiboLink (AmiLoop or omllbolink) device.
 
 These devices are generic espruino boards sell on different forms, normally are Keychains drop shaped, but also there are some Puck or Sheika Slate shaped.
