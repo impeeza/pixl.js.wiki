@@ -6,15 +6,15 @@ The pixl.jx project is a forked version of the original [Pixl.js](http://www.esp
 This fork is divided in two main sections, Hardware and Firmware
 
 
-## **[Hardware](1.Hardware)**
+## **[Hardware](01-Hardware)**
 [![Example](https://github.com/solosky/pixl.js/raw/main/assets/pixljs-3.jpg "Example")](https://github.com/solosky/pixl.js/raw/main/assets/pixljs-3.jpg "Example")
-- ### [PCB](1.Hardware#PCB)
-- ### [BOM](1.Hardware#BOM)
-- ### [Pictures](1.Hardware#Pictures)
-- ### [Demo](1.Hardware#Demo)
-- ### [Shell](1.Hardware#Shell)
-- ### [OLED version](1.Hardware#OLED-version) 
-- ### [Alternative Boards](1.Hardware#Boards-Thirdparty)
+- ### [PCB](01-Hardware#PCB)
+- ### [BOM](01-Hardware#BOM)
+- ### [Pictures](01-Hardware#Pictures)
+- ### [Demo](01-Hardware#Demo)
+- ### [Shell](01-Hardware#Shell)
+- ### [OLED version](01-Hardware#OLED-version) 
+- ### [Alternative Boards](01-Hardware#Boards-Thirdparty)
 
 ## **Firmware**
 In order to use some features of the firmware you must to provide «key_retail.bin» file, should be uploaded to the root directory of the device storage before it can be used.  You need to provide a legally adquired one, you can use a tool to extract it from your console (3DS or Switch).
@@ -22,21 +22,21 @@ In order to use some features of the firmware you must to provide «key_retail.b
 >MD5:	45fd53569f5765eef9c337bd5172f937
 >SHA1:	bbdbb49a917d14f7a997d327ba40d40c39e606ce
 
-- ### A guide to [Flash the Firmware](2.Flash-Firmware "Flash the Firmware")
-- ### [Building the firmware](3.Build-Firmware)
-- ### [Using the firmware](4.Using-Firmware)
-    - #### [Concepts](4.Using-Firmware/#Firmware-Concepts)
-    - #### [Amiibo Emulator App](4.Using-Firmware/#Amiibo-Emulator)
-    - #### [Amiibo Database App](4.Using-Firmware/#Amiibo-Database)
-    - #### [AmiiboLink Emulator APP](4.Using-Firmware/#AmiiboLink)
-    - #### [BLE File Transfer APP](4.Using-Firmware/#BLE-File-Transfer)
-    - #### [Settings APP](4.Using-Firmware/#Settings-1)
+- ### A guide to [Flash the Firmware](02-Flash-Firmware "Flash the Firmware")
+- ### [Building the firmware](03-Build-Firmware)
+- ### [Using the firmware](04-Using-Firmware)
+    - #### [Concepts](04-Using-Firmware/#Firmware-Concepts)
+    - #### [Amiibo Emulator App](04-Using-Firmware/#Amiibo-Emulator)
+    - #### [Amiibo Database App](04-Using-Firmware/#Amiibo-Database)
+    - #### [AmiiboLink Emulator APP](04-Using-Firmware/#AmiiboLink)
+    - #### [BLE File Transfer APP](04-Using-Firmware/#BLE-File-Transfer)
+    - #### [Settings APP](04-Using-Firmware/#Settings-1)
 
 ## Techinical Documentation
-- ### [Bluetooth BLE File Transfer protocol](5.1.ble_protocol)
-- ### [AmiiboLink BLE Protocol](5.2.amiibolink_ble)
-- ### [Amiibo Database Doc.](5.3.amiidb)
-- ### [video player](5.4.video_player) (Retired on Firmware 2.5.2 due to flash size restrictions.
+- ### [Bluetooth BLE File Transfer protocol](05+1-ble_protocol)
+- ### [AmiiboLink BLE Protocol](05+2-amiibolink_ble)
+- ### [Amiibo Database Doc.](05+3-amiidb)
+- ### [video player](05+4-video_player) (Retired on Firmware 2.5.2 due to flash size restrictions.
 
 ## Credits
 
