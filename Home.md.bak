@@ -24,8 +24,8 @@ In order to use some features of the firmware you must to provide «key_retail.b
 
 - ### A guide to [Flash the Firmware](Flash-Firmware "Flash the Firmware")
 - ### [Building the firmware](Build-Firmware)
-- ### Using the firmware
-    - #### Amiibo Emulator App
+- ### [Using the firmware](Using-Firmware)
+    - #### [Amiibo Emulator App](Using-Firmware/#Amiibo-Emulator)
     - #### Amiibo Database App
     - #### AmiiboLink Emulator APP
     - #### BLE File Transfer APP
