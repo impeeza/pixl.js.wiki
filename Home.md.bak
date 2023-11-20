@@ -33,11 +33,10 @@ In order to use some features of the firmware you must to provide «key_retail.b
     - #### [Settings APP](Using-Firmware/#Settings-1)
 
 ## Techinical Documentation
-- ### bluetooth protocol
-- ### amiibolink_ble
-- ### amiidb
-- ### ble_protocol
-- ### video_player
+- ### [bluetooth BLE File Transfer protocol](ble_protocol)
+- ### [amiibolink_ble](amiibolink_ble)
+- ### [amiidb](amiidb)
+- ### [video_player](video_player)
 
 ## Credits
 
