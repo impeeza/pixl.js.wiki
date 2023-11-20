@@ -117,7 +117,7 @@ Returns to the file list of current folder.
 Exit the amiibo emulator application.
 
 ----
-#Amiibo Database
+# Amiibo Database
 This application allows the emulation of amiibo from the list of well know ones, using legally available information like the model info, then when you select one, a new virtual amiibo is created on memory using a random UUID.  In order to use this application you must to provide your «key_retail.bin» file.
 
 _Each time one an amiibo is used the initial UUID is random generated._

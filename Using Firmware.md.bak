@@ -312,6 +312,6 @@ Set the time when the device go to sleep after the last user input or amiibo rea
 ## Firmware Update
 This option put the device in the DFU mode, allowing OTA firmware update, you can update the firmware using the iNFC or the web page.
 
-You can go to the URL https://thegecko.github.io/web-bluetooth-dfu/ to upload the firmware, this page also can be open through the official site https://pixl.amiibo.xyz/
+You can go to the URL [https://thegecko.github.io/web-bluetooth-dfu/](https://thegecko.github.io/web-bluetooth-dfu/) to upload the firmware, this page also can be open through the official site [https://pixl.amiibo.xyz/](https://pixl.amiibo.xyz/)
 ## System Reboot
 Allows you to reboot the device and get back to the state after you remove and put the battery.
