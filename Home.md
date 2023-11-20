@@ -30,7 +30,7 @@ In order to use some features of the firmware you must to provide «key_retail.b
     - #### [Amiibo Database App](Using-Firmware/#Amiibo-Database)
     - #### [AmiiboLink Emulator APP](Using-Firmware/#AmiiboLink)
     - #### [BLE File Transfer APP](Using-Firmware/#BLE-File-Transfer)
-    - #### [Settings APP](Using-Firmware/#Settings)
+    - #### [Settings APP](Using-Firmware/#Settings-1)
 
 ## Techinical Documentation
 - ### bluetooth protocol
